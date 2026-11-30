@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-11-30T15:47:43.480Z",
+  "updatedAt": "2026-11-30T16:04:20.466Z",
   "events": [
+    {
+      "id": "08db0733-2237-45f2-96da-f1e1e809d97e",
+      "at": "2026-11-30T16:03:44.600Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Exception: Service error: Drive\n    at checkArtworkCompletion (Code:122:20)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "e7e7b816-5a1c-45e1-a85c-8dfe7e463348",
+      "at": "2026-11-30T16:03:08.743Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "94a0f45a-3019-4205-88d6-3e46a281a71e",
       "at": "2026-11-30T15:44:06.512Z",
@@ -878,24 +896,6 @@
     {
       "id": "a84d5dc3-bb2b-4e1a-b048-55e824442543",
       "at": "2026-11-29T11:37:05.601Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "e51ec663-e44b-4893-892b-5705ae1d604d",
-      "at": "2026-11-29T11:22:05.365Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "4d444b90-0fdf-40ab-85c4-4f4b00c2e626",
-      "at": "2026-11-29T11:05:05.747Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
