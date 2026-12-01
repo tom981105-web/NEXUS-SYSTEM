@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-01T18:44:11.754Z",
+  "updatedAt": "2026-12-01T18:59:33.451Z",
   "events": [
+    {
+      "id": "626a66ce-eaa4-4ce1-a9c0-a25761916f92",
+      "at": "2026-12-01T18:56:52.539Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "SYSTEM 사용량 동기화 실패: Exception: Address unavailable: https://api.github.com/repos/tom981105-web/NEXUS-SYSTEM/contents/systems/art-archive/system-history.json?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at updateSystemHistory_ (Code:3549:16)\n    at checkArtworkCompletion (Code:236:7)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "a40ddfd2-cd95-496e-837b-b316bb118481",
+      "at": "2026-12-01T18:47:05.889Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "9450fbbe-ca16-46ad-b40a-dc5cbc2bf582",
       "at": "2026-12-01T18:37:04.590Z",
@@ -878,24 +896,6 @@
     {
       "id": "de35e284-a780-4702-9089-390bee4e8823",
       "at": "2026-11-30T18:24:07.782Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "ad54ea01-2c91-45aa-9915-f6d14a372f68",
-      "at": "2026-11-30T18:09:06.947Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "bc606e82-edff-4358-93ad-a5a5c8c08e3a",
-      "at": "2026-11-30T17:54:07.229Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
