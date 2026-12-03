@@ -1,17 +1,17 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-03T12:14:14.576Z",
+  "updatedAt": "2026-12-03T12:30:05.576Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-03T12:14:00.416Z",
-      "finishedAt": "2026-12-03T12:14:05.583Z",
+      "startedAt": "2026-12-03T12:26:00.985Z",
+      "finishedAt": "2026-12-03T12:29:33.936Z",
       "result": "success",
-      "durationMs": 5167,
-      "error": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+      "durationMs": 212951,
+      "error": null
     },
     "consecutiveFailures": 0,
     "busyOrSkipped": false,
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-03T12:14:15.329Z",
+    "updatedAt": "2026-12-03T12:30:05.771Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-03T12:14:03.193Z",
+    "checkedAt": "2026-12-03T12:29:50.943Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-03",
     "planned": 16,
