@@ -1,16 +1,16 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-03T07:45:26.480Z",
+  "updatedAt": "2026-12-03T08:01:29.508Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-03T07:43:00.548Z",
-      "finishedAt": "2026-12-03T07:45:19.687Z",
+      "startedAt": "2026-12-03T07:58:00.669Z",
+      "finishedAt": "2026-12-03T08:01:20.075Z",
       "result": "skipped",
-      "durationMs": 139139,
+      "durationMs": 199406,
       "error": null
     },
     "consecutiveFailures": 0,
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-03T07:45:26.893Z",
+    "updatedAt": "2026-12-03T08:01:30.056Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-03T07:45:16.214Z",
+    "checkedAt": "2026-12-03T08:01:17.097Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-03",
     "planned": 16,
@@ -389,7 +389,7 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예약시각 전"
+        "diagnosis": "예정시각 경과 후 로그 생성 대기"
       },
       {
         "series": "묵수",
