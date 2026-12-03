@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-03T07:14:36.767Z",
+  "updatedAt": "2026-12-03T07:45:29.614Z",
   "events": [
+    {
+      "id": "64057853-0c29-466c-a552-f7c3a1e62ca3",
+      "at": "2026-12-03T07:45:06.713Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
+    {
+      "id": "a18ef1be-2dcf-46ce-9939-dc03f50c04e2",
+      "at": "2026-12-03T07:30:05.564Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "3782aa85-f104-4206-b959-d5ca8c82497d",
       "at": "2026-12-03T07:14:06.106Z",
@@ -883,24 +901,6 @@
       "status": "skipped",
       "title": "Apps Script 실행 건너뜀",
       "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "462a4bb4-c84c-477b-832c-d5f3871795f2",
-      "at": "2026-12-02T14:51:06.092Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "13c9a30b-10f0-489e-9a23-2a743bcabde2",
-      "at": "2026-12-02T14:36:32.754Z",
-      "service": "Apps Script",
-      "level": "success",
-      "status": "success",
-      "title": "Apps Script 정상 복구",
-      "message": "checkArtworkCompletion"
     }
   ]
 }
