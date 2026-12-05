@@ -1,7 +1,16 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-05T08:51:09.898Z",
+  "updatedAt": "2026-12-05T09:07:02.584Z",
   "events": [
+    {
+      "id": "3fc45b3a-44cd-46bd-8b2e-3e142c18b5f3",
+      "at": "2026-12-05T09:02:06.132Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "13a609d0-8271-4609-8b35-185de0fe722d",
       "at": "2026-12-05T08:45:07.310Z",
@@ -892,15 +901,6 @@
       "status": "skipped",
       "title": "Apps Script 실행 건너뜀",
       "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "d54de6ff-b925-4af1-b617-7bc0b54d5aed",
-      "at": "2026-12-04T03:58:48.624Z",
-      "service": "Apps Script",
-      "level": "success",
-      "status": "success",
-      "title": "Apps Script 정상 복구",
-      "message": "checkArtworkCompletion"
     }
   ]
 }
