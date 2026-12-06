@@ -1,7 +1,16 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-06T10:54:31.403Z",
+  "updatedAt": "2026-12-06T11:10:31.363Z",
   "events": [
+    {
+      "id": "e4106de5-a353-42b7-935c-498fc59be118",
+      "at": "2026-12-06T11:05:05.351Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "3043b2c1-7ce2-4929-8c1c-5c67b248c956",
       "at": "2026-12-06T10:48:07.489Z",
@@ -887,15 +896,6 @@
     {
       "id": "7879f63c-15d1-469e-9044-84315043d38f",
       "at": "2026-12-05T05:20:09.776Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "7b369a27-6a82-4c93-947e-6f6ec08bb86d",
-      "at": "2026-12-05T05:01:08.909Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
