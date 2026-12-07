@@ -1,21 +1,21 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-07T10:33:25.491Z",
+  "updatedAt": "2026-12-07T10:48:33.062Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-07T10:32:01.174Z",
-      "finishedAt": "2026-12-07T10:33:23.040Z",
+      "startedAt": "2026-12-07T10:45:01.446Z",
+      "finishedAt": "2026-12-07T10:48:20.164Z",
       "result": "skipped",
-      "durationMs": 81866,
-      "error": null
+      "durationMs": 198718,
+      "error": "Exception: Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/contents/js/works.js?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at getArchiveDriveFileIds_ (Code:272:14)\n    at checkArtworkCompletion (Code:117:28)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
     },
-    "consecutiveFailures": 0,
+    "consecutiveFailures": 1,
     "busyOrSkipped": true,
-    "busyReason": "중복 실행 방지를 위해 이번 회차를 건너뜀",
+    "busyReason": "Exception: Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/contents/js/works.js?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at getArchiveDriveFileIds_ (Code:272:14)\n    at checkArtworkCompletion (Code:117:28)\n    at __GS_INTERNAL_top_function_call__.gs:1:8",
     "triggerInventoryAvailable": false
   },
   "notionSync": {
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-07T10:33:25.924Z",
+    "updatedAt": "2026-12-07T10:48:33.273Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-07T10:33:15.645Z",
+    "checkedAt": "2026-12-07T10:48:20.492Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-07",
     "planned": 16,
