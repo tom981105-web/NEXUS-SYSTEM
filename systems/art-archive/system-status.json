@@ -1,21 +1,21 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-07T21:19:04.560Z",
+  "updatedAt": "2026-12-07T21:34:34.837Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "ok",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-07T21:18:00.546Z",
-      "finishedAt": "2026-12-07T21:18:40.398Z",
-      "result": "success",
-      "durationMs": 39852,
-      "error": null
+      "startedAt": "2026-12-07T21:34:00.816Z",
+      "finishedAt": "2026-12-07T21:34:06.077Z",
+      "result": "skipped",
+      "durationMs": 5261,
+      "error": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
     },
     "consecutiveFailures": 0,
-    "busyOrSkipped": false,
-    "busyReason": null,
+    "busyOrSkipped": true,
+    "busyReason": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀",
     "triggerInventoryAvailable": false
   },
   "notionSync": {
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-07T21:19:04.665Z",
+    "updatedAt": "2026-12-07T21:34:35.448Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-07T21:18:52.124Z",
+    "checkedAt": "2026-12-07T21:34:19.673Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-08",
     "planned": 16,
@@ -375,7 +375,7 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예약시각 전"
+        "diagnosis": "예정시각 경과 후 로그 생성 대기"
       },
       {
         "series": "크레스트",
