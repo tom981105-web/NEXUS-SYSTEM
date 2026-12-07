@@ -1,7 +1,16 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-07T13:45:35.377Z",
+  "updatedAt": "2026-12-07T14:02:18.621Z",
   "events": [
+    {
+      "id": "f5714b9c-71bd-4164-a82b-3b6353ad3543",
+      "at": "2026-12-07T13:49:06.321Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "d0cddf8d-b341-40fd-bfd5-0fa5237d25a2",
       "at": "2026-12-07T13:33:05.728Z",
@@ -892,15 +901,6 @@
       "status": "failed",
       "title": "Apps Script 실행 실패",
       "message": "SYSTEM 사용량 동기화 실패: Error: GitHub 파일 읽기 실패 [NEXUS] (NEXUS-SYSTEM/systems/art-archive/system-usage.json): HTTP 504 / \n    at githubReadTextFile_ (Code:2122:11)\n    at updateSystemUsage_ (Code:3315:16)\n    at checkArtworkCompletion (Code:235:7)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
-    },
-    {
-      "id": "9c8fb1da-8577-4583-a0bc-c43c38cb8cba",
-      "at": "2026-12-06T13:15:05.452Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
     }
   ]
 }
