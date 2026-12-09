@@ -1,21 +1,21 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-09T07:23:25.293Z",
+  "updatedAt": "2026-12-09T07:24:42.430Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-09T07:23:00.272Z",
-      "finishedAt": "2026-12-09T07:23:05.361Z",
+      "startedAt": "2026-12-09T07:22:01.217Z",
+      "finishedAt": "2026-12-09T07:24:23.726Z",
       "result": "skipped",
-      "durationMs": 5089,
-      "error": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+      "durationMs": 142509,
+      "error": "SYSTEM 사용량 동기화 실패: Exception: Address unavailable: https://api.github.com/repos/tom981105-web/NEXUS-SYSTEM/contents/systems/art-archive/system-usage.json?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at updateSystemUsage_ (Code:3315:16)\n    at checkArtworkCompletion (Code:235:7)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
     },
-    "consecutiveFailures": 0,
+    "consecutiveFailures": 1,
     "busyOrSkipped": true,
-    "busyReason": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀",
+    "busyReason": "SYSTEM 사용량 동기화 실패: Exception: Address unavailable: https://api.github.com/repos/tom981105-web/NEXUS-SYSTEM/contents/systems/art-archive/system-usage.json?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at updateSystemUsage_ (Code:3315:16)\n    at checkArtworkCompletion (Code:235:7)\n    at __GS_INTERNAL_top_function_call__.gs:1:8",
     "triggerInventoryAvailable": false
   },
   "notionSync": {
@@ -30,9 +30,9 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-09T07:23:25.681Z",
-    "fetchResult": "success",
-    "error": null,
+    "updatedAt": "2026-12-09T07:24:43.538Z",
+    "fetchResult": "failed",
+    "error": "Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/commits?sha=main&per_page=10",
     "latestRun": {
       "id": 39324634386,
       "name": "pages build and deployment",
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-09T07:23:14.821Z",
+    "checkedAt": "2026-12-09T07:24:22.075Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-09",
     "planned": 16,
