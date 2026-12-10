@@ -1,21 +1,21 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-10T19:06:40.476Z",
+  "updatedAt": "2026-12-10T19:23:15.530Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "ok",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-10T19:05:00.136Z",
-      "finishedAt": "2026-12-10T19:06:29.364Z",
-      "result": "skipped",
-      "durationMs": 89228,
-      "error": "SYSTEM 사용량 동기화 실패: Exception: Address unavailable: https://api.github.com/repos/tom981105-web/NEXUS-SYSTEM/contents/systems/art-archive/system-usage.json?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at updateSystemUsage_ (Code:3315:16)\n    at checkArtworkCompletion (Code:235:7)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+      "startedAt": "2026-12-10T19:23:00.445Z",
+      "finishedAt": "2026-12-10T19:23:05.574Z",
+      "result": "success",
+      "durationMs": 5129,
+      "error": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
     },
-    "consecutiveFailures": 1,
-    "busyOrSkipped": true,
-    "busyReason": "SYSTEM 사용량 동기화 실패: Exception: Address unavailable: https://api.github.com/repos/tom981105-web/NEXUS-SYSTEM/contents/systems/art-archive/system-usage.json?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at updateSystemUsage_ (Code:3315:16)\n    at checkArtworkCompletion (Code:235:7)\n    at __GS_INTERNAL_top_function_call__.gs:1:8",
+    "consecutiveFailures": 0,
+    "busyOrSkipped": false,
+    "busyReason": null,
     "triggerInventoryAvailable": false
   },
   "notionSync": {
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-10T19:06:40.757Z",
+    "updatedAt": "2026-12-10T19:23:16.197Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-10T19:06:25.078Z",
+    "checkedAt": "2026-12-10T19:22:54.225Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-11",
     "planned": 16,
