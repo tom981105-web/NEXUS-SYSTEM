@@ -1,16 +1,16 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-10T08:34:38.056Z",
+  "updatedAt": "2026-12-10T08:49:52.815Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-10T08:32:00.794Z",
-      "finishedAt": "2026-12-10T08:34:06.690Z",
+      "startedAt": "2026-12-10T08:49:00.096Z",
+      "finishedAt": "2026-12-10T08:49:32.889Z",
       "result": "success",
-      "durationMs": 125896,
+      "durationMs": 32793,
       "error": null
     },
     "consecutiveFailures": 0,
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-10T08:34:38.879Z",
+    "updatedAt": "2026-12-10T08:49:53.240Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,16 +253,16 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-10T08:34:20.466Z",
+    "checkedAt": "2026-12-10T08:49:41.355Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-10",
     "planned": 16,
     "success": 0,
     "failed": 0,
     "stalled": 0,
-    "missed": 8,
+    "missed": 10,
     "running": 0,
-    "pending": 8,
+    "pending": 6,
     "status": "error",
     "slots": [
       {
@@ -380,7 +380,7 @@
       {
         "series": "크레스트",
         "scheduledTime": "17:00",
-        "status": "PENDING",
+        "status": "MISSED",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -389,12 +389,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 경과 후 로그 생성 대기"
+        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
       },
       {
         "series": "묵수",
         "scheduledTime": "17:03",
-        "status": "PENDING",
+        "status": "MISSED",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -403,7 +403,7 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 경과 후 로그 생성 대기"
+        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
       },
       {
         "series": "신수",
