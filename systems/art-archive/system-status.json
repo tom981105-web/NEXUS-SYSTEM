@@ -1,16 +1,16 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-10T20:44:52.936Z",
+  "updatedAt": "2026-12-10T21:00:30.376Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "ok",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-10T20:44:00.594Z",
-      "finishedAt": "2026-12-10T20:44:05.904Z",
+      "startedAt": "2026-12-10T21:00:00.257Z",
+      "finishedAt": "2026-12-10T21:00:05.361Z",
       "result": "skipped",
-      "durationMs": 5310,
+      "durationMs": 5104,
       "error": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
     },
     "consecutiveFailures": 0,
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-10T20:44:53.504Z",
+    "updatedAt": "2026-12-10T21:00:30.933Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-10T20:44:29.991Z",
+    "checkedAt": "2026-12-10T21:00:14.423Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-11",
     "planned": 16,
@@ -277,7 +277,7 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예약시각 전"
+        "diagnosis": "예정시각 경과 후 로그 생성 대기"
       },
       {
         "series": "묵수",
