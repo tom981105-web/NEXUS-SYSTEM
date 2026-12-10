@@ -1,19 +1,19 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-10T03:53:50.988Z",
+  "updatedAt": "2026-12-10T04:09:52.024Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-10T03:53:00.118Z",
-      "finishedAt": "2026-12-10T03:53:30.263Z",
-      "result": "success",
-      "durationMs": 30145,
-      "error": null
+      "startedAt": "2026-12-10T04:09:00.214Z",
+      "finishedAt": "2026-12-10T04:09:32.075Z",
+      "result": "failed",
+      "durationMs": 31861,
+      "error": "Exception: Data storage error\n    at checkArtworkCompletion (Code:130:37)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
     },
-    "consecutiveFailures": 0,
+    "consecutiveFailures": 1,
     "busyOrSkipped": false,
     "busyReason": null,
     "triggerInventoryAvailable": false
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-10T03:53:51.343Z",
+    "updatedAt": "2026-12-10T04:09:52.420Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-10T03:53:38.722Z",
+    "checkedAt": "2026-12-10T04:09:40.420Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-10",
     "planned": 16,
