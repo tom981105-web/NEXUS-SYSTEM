@@ -1,7 +1,16 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-10T20:44:06.748Z",
+  "updatedAt": "2026-12-10T21:00:33.905Z",
   "events": [
+    {
+      "id": "30b20208-7be0-43f8-96c5-9dadc5de6512",
+      "at": "2026-12-10T20:47:06.795Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "380422db-1d47-498d-b7fd-cc500eb20813",
       "at": "2026-12-10T20:31:05.932Z",
@@ -892,15 +901,6 @@
       "status": "failed",
       "title": "Apps Script 실행 실패",
       "message": "Exception: Data storage error\n    at checkArtworkCompletion (Code:130:37)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
-    },
-    {
-      "id": "17aebafa-0bf6-48f8-90da-0f4c8d83d995",
-      "at": "2026-12-10T03:55:05.463Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
     }
   ]
 }
