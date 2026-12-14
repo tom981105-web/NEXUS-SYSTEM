@@ -1,7 +1,16 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-14T22:39:56.616Z",
+  "updatedAt": "2026-12-14T22:55:58.489Z",
   "events": [
+    {
+      "id": "25036393-7461-4ecc-85fd-b36c365580b1",
+      "at": "2026-12-14T22:43:08.471Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "41a61ea1-8ec4-4882-8d50-0b2f8462dd96",
       "at": "2026-12-14T22:28:05.359Z",
@@ -892,15 +901,6 @@
       "status": "success",
       "title": "Apps Script 정상 복구",
       "message": "checkArtworkCompletion"
-    },
-    {
-      "id": "ab845f5c-5ed1-434b-ad1d-cedf0d923caa",
-      "at": "2026-12-13T23:57:28.267Z",
-      "service": "Apps Script",
-      "level": "error",
-      "status": "failed",
-      "title": "Apps Script 실행 실패",
-      "message": "SYSTEM 사용량 동기화 실패: Exception: Address unavailable: https://api.github.com/repos/tom981105-web/NEXUS-SYSTEM/contents/systems/art-archive/system-history.json?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at updateSystemHistory_ (Code:3549:16)\n    at checkArtworkCompletion (Code:236:7)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
     }
   ]
 }
