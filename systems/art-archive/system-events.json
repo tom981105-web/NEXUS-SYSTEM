@@ -1,7 +1,16 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-15T19:18:34.739Z",
+  "updatedAt": "2026-12-15T19:20:01.036Z",
   "events": [
+    {
+      "id": "8d3fe672-b58f-4fc1-8a24-cbe81de467dc",
+      "at": "2026-12-15T19:19:31.773Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "SYSTEM 사용량 동기화 실패: Error: GitHub 파일 읽기 실패 [NEXUS] (NEXUS-SYSTEM/systems/art-archive/system-usage.json): HTTP 502 / <!DOCTYPE html>\r\n<!--\r\n\r\nHello future GitHubber! I bet you're here to remove those nasty inline styles,\r\nDRY up these templates and make 'em nice and re-usable, right?\r\n\r\nPlease, don't. https://github.com/styleguide/templates/2.0\r\n\r\n-->\r\n<html>\r\n  <head>\r\n    <title>Unicorn! &middot; GitHub</title>\r\n    <style type=\"text/css\" media=\"screen\">\r\n      body {\r\n        background-color: "
+    },
     {
       "id": "a2e31696-8901-4288-b2bb-1e707f6291f7",
       "at": "2026-12-15T19:06:05.708Z",
@@ -887,15 +896,6 @@
     {
       "id": "dabcd993-7298-437c-9b25-0019a45ea7a7",
       "at": "2026-12-14T15:44:05.555Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "3d52a072-4ac6-49a4-bd36-70d7b7eab8ce",
-      "at": "2026-12-14T15:28:05.729Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
