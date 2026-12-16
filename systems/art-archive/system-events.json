@@ -1,7 +1,34 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-16T17:43:09.342Z",
+  "updatedAt": "2026-12-16T17:58:33.059Z",
   "events": [
+    {
+      "id": "67e6a9af-d080-40ee-9113-b8b1e7e37ec6",
+      "at": "2026-12-16T17:58:09.723Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Exception: Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/contents/js/works.js?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at getArchiveDriveFileIds_ (Code:272:14)\n    at checkArtworkCompletion (Code:117:28)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "dd927ce3-96ba-4afa-8fcb-48ea2d2b4154",
+      "at": "2026-12-16T17:45:11.201Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Exception: Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/contents/js/works.js?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "22f5ed06-aebf-4df4-9abb-0ec5d16eee60",
+      "at": "2026-12-16T17:45:06.207Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "5c46314f-ad73-420e-ae60-36280b8d3a2a",
       "at": "2026-12-16T17:29:06.234Z",
@@ -869,33 +896,6 @@
     {
       "id": "f43462c1-0544-4888-b327-a5a0dee6e9dd",
       "at": "2026-12-15T19:21:06.238Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "8d3fe672-b58f-4fc1-8a24-cbe81de467dc",
-      "at": "2026-12-15T19:19:31.773Z",
-      "service": "Apps Script",
-      "level": "error",
-      "status": "failed",
-      "title": "Apps Script 실행 실패",
-      "message": "SYSTEM 사용량 동기화 실패: Error: GitHub 파일 읽기 실패 [NEXUS] (NEXUS-SYSTEM/systems/art-archive/system-usage.json): HTTP 502 / <!DOCTYPE html>\r\n<!--\r\n\r\nHello future GitHubber! I bet you're here to remove those nasty inline styles,\r\nDRY up these templates and make 'em nice and re-usable, right?\r\n\r\nPlease, don't. https://github.com/styleguide/templates/2.0\r\n\r\n-->\r\n<html>\r\n  <head>\r\n    <title>Unicorn! &middot; GitHub</title>\r\n    <style type=\"text/css\" media=\"screen\">\r\n      body {\r\n        background-color: "
-    },
-    {
-      "id": "a2e31696-8901-4288-b2bb-1e707f6291f7",
-      "at": "2026-12-15T19:06:05.708Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "2db4c976-ca1d-4e11-acc5-a77ba0f4b846",
-      "at": "2026-12-15T18:49:06.144Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
