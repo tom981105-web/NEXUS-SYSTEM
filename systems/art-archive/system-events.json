@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-16T20:39:06.911Z",
+  "updatedAt": "2026-12-16T20:48:05.857Z",
   "events": [
+    {
+      "id": "bfd15bda-aa7c-4f5c-b2d9-03930a020f01",
+      "at": "2026-12-16T20:47:36.611Z",
+      "service": "Apps Script",
+      "level": "success",
+      "status": "success",
+      "title": "Apps Script 정상 복구",
+      "message": "checkArtworkCompletion"
+    },
+    {
+      "id": "34de94b6-192d-4311-8e43-5bdbccad4896",
+      "at": "2026-12-16T20:46:57.608Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "SYSTEM 사용량 동기화 실패: Exception: Address unavailable: https://api.github.com/repos/tom981105-web/NEXUS-SYSTEM/contents/systems/art-archive/system-usage.json?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at updateSystemUsage_ (Code:3315:16)\n    at checkArtworkCompletion (Code:235:7)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
     {
       "id": "d84a3f69-e14e-46da-a0fd-1360ac9a2bcc",
       "at": "2026-12-16T20:38:37.822Z",
@@ -878,24 +896,6 @@
     {
       "id": "0dd8d3a5-185a-4e93-bb35-7d5a15db476c",
       "at": "2026-12-16T01:17:06.188Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "06da3426-9f48-42b5-b2bd-c537301c4165",
-      "at": "2026-12-16T00:59:06.024Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "0684ea91-f317-4e61-abb7-9d680addfa9e",
-      "at": "2026-12-16T00:40:05.858Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
