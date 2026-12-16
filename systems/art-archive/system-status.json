@@ -1,21 +1,21 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-16T19:55:34.966Z",
+  "updatedAt": "2026-12-16T20:11:29.234Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "ok",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-16T19:54:01.693Z",
-      "finishedAt": "2026-12-16T19:55:24.606Z",
-      "result": "skipped",
-      "durationMs": 82913,
+      "startedAt": "2026-12-16T20:10:00.732Z",
+      "finishedAt": "2026-12-16T20:11:05.932Z",
+      "result": "success",
+      "durationMs": 65200,
       "error": null
     },
     "consecutiveFailures": 0,
-    "busyOrSkipped": true,
-    "busyReason": "중복 실행 방지를 위해 이번 회차를 건너뜀",
+    "busyOrSkipped": false,
+    "busyReason": null,
     "triggerInventoryAvailable": false
   },
   "notionSync": {
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-16T19:55:35.263Z",
+    "updatedAt": "2026-12-16T20:11:29.826Z",
     "fetchResult": "success",
     "error": null,
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-16T19:55:22.247Z",
+    "checkedAt": "2026-12-16T20:11:14.991Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-17",
     "planned": 16,
