@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-16T18:49:24.646Z",
+  "updatedAt": "2026-12-16T19:05:51.577Z",
   "events": [
+    {
+      "id": "36336ee2-0797-453a-9a8b-635ff9a41717",
+      "at": "2026-12-16T18:59:09.875Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Exception: Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/contents/js/works.js?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "a5a1c20b-9713-409a-99aa-cb47c4422dab",
+      "at": "2026-12-16T18:53:05.799Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "a390853f-e9c7-4619-87f8-af0b97c92460",
       "at": "2026-12-16T18:49:02.208Z",
@@ -878,24 +896,6 @@
     {
       "id": "148221f6-b269-4484-98cf-0d480f706853",
       "at": "2026-12-15T21:18:06.602Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "6628cb04-96bf-4bf4-b15b-74c74b9728c7",
-      "at": "2026-12-15T21:03:05.928Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "2c89bccf-e499-478a-939f-392a752c64db",
-      "at": "2026-12-15T20:46:06.300Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
