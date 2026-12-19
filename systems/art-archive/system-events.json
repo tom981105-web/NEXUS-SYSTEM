@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-19T09:49:37.947Z",
+  "updatedAt": "2026-12-19T10:05:36.739Z",
   "events": [
+    {
+      "id": "2ff7a986-71d7-4abc-9480-9879dd1b60d3",
+      "at": "2026-12-19T10:05:06.287Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
+    {
+      "id": "0219afdc-f02f-476f-91eb-fbd1bce6d3e0",
+      "at": "2026-12-19T10:05:05.159Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Exception: Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/contents/js/works.js?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
     {
       "id": "56b2e402-2483-48f8-832d-787f578d32b9",
       "at": "2026-12-19T09:47:33.656Z",
@@ -878,24 +896,6 @@
     {
       "id": "3b357390-a254-4c7b-af11-5c1ae09f0f53",
       "at": "2026-12-18T10:25:23.729Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "fcd09508-3487-4a6a-9cab-8d7571bfc1b6",
-      "at": "2026-12-18T10:16:49.759Z",
-      "service": "Apps Script",
-      "level": "error",
-      "status": "failed",
-      "title": "Apps Script 실행 실패",
-      "message": "Exception: Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/contents/js/works.js?ref=main\n    at githubReadTextFile_ (Code:2115:32)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
-    },
-    {
-      "id": "d7af6fe6-6bed-4032-b92a-8afbc10861f6",
-      "at": "2026-12-18T10:06:04.104Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
