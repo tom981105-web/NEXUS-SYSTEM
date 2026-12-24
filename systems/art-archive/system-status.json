@@ -1,21 +1,21 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-24T19:50:05.086Z",
+  "updatedAt": "2026-12-24T20:05:28.989Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "ok",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-24T19:49:00.239Z",
-      "finishedAt": "2026-12-24T19:49:40.257Z",
-      "result": "success",
-      "durationMs": 40018,
-      "error": null
+      "startedAt": "2026-12-24T20:05:00.049Z",
+      "finishedAt": "2026-12-24T20:05:05.113Z",
+      "result": "skipped",
+      "durationMs": 5064,
+      "error": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
     },
     "consecutiveFailures": 0,
-    "busyOrSkipped": false,
-    "busyReason": null,
+    "busyOrSkipped": true,
+    "busyReason": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀",
     "triggerInventoryAvailable": false
   },
   "notionSync": {
@@ -30,9 +30,9 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-24T19:50:05.590Z",
-    "fetchResult": "success",
-    "error": null,
+    "updatedAt": "2026-12-24T20:05:29.414Z",
+    "fetchResult": "failed",
+    "error": "Address unavailable: https://api.github.com/repos/tom981105-web/art-archive/commits?sha=main&per_page=10",
     "latestRun": {
       "id": 39324634386,
       "name": "pages build and deployment",
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-24T19:49:47.636Z",
+    "checkedAt": "2026-12-24T20:05:13.427Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-25",
     "planned": 16,
