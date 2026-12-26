@@ -1,19 +1,19 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-26T14:56:47.405Z",
+  "updatedAt": "2026-12-26T15:12:46.246Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-26T14:56:00.109Z",
-      "finishedAt": "2026-12-26T14:56:21.145Z",
+      "startedAt": "2026-12-26T15:12:00.366Z",
+      "finishedAt": "2026-12-26T15:12:18.146Z",
       "result": "failed",
-      "durationMs": 21036,
+      "durationMs": 17780,
       "error": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
     },
-    "consecutiveFailures": 45,
+    "consecutiveFailures": 61,
     "busyOrSkipped": false,
     "busyReason": null,
     "triggerInventoryAvailable": false
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-26T14:56:47.594Z",
+    "updatedAt": "2026-12-26T15:12:46.396Z",
     "fetchResult": "failed",
     "error": "GitHub API 조회 실패 (/actions/runs?branch=main&per_page=10, HTTP 401): {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
     "latestRun": {
@@ -253,22 +253,22 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-26T14:56:33.759Z",
+    "checkedAt": "2026-12-26T15:12:30.228Z",
     "timezone": "Asia/Seoul",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "planned": 16,
     "success": 0,
     "failed": 0,
     "stalled": 0,
-    "missed": 16,
+    "missed": 0,
     "running": 0,
-    "pending": 0,
-    "status": "error",
+    "pending": 16,
+    "status": "pending",
     "slots": [
       {
         "series": "크레스트",
         "scheduledTime": "06:00",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -277,12 +277,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "묵수",
         "scheduledTime": "06:03",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -291,12 +291,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "신수",
         "scheduledTime": "06:06",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -305,12 +305,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "수채화",
         "scheduledTime": "06:09",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -319,12 +319,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "펄퍼스",
         "scheduledTime": "06:12",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -333,12 +333,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "잉크",
         "scheduledTime": "06:15",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -347,12 +347,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "성수",
         "scheduledTime": "06:18",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -361,12 +361,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "융화",
         "scheduledTime": "06:21",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -375,12 +375,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "크레스트",
         "scheduledTime": "17:00",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -389,12 +389,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "묵수",
         "scheduledTime": "17:03",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -403,12 +403,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "신수",
         "scheduledTime": "17:06",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -417,12 +417,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "수채화",
         "scheduledTime": "17:09",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -431,12 +431,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "펄퍼스",
         "scheduledTime": "17:12",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -445,12 +445,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "잉크",
         "scheduledTime": "17:15",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -459,12 +459,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "성수",
         "scheduledTime": "17:18",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -473,12 +473,12 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       },
       {
         "series": "융화",
         "scheduledTime": "17:21",
-        "status": "MISSED",
+        "status": "PENDING",
         "logRow": null,
         "runId": null,
         "stage": null,
@@ -487,7 +487,7 @@
         "filename": null,
         "startDelaySeconds": null,
         "elapsedMinutes": null,
-        "diagnosis": "예정시각 후 45분이 지났지만 실행 로그가 없음"
+        "diagnosis": "예약시각 전"
       }
     ]
   }
