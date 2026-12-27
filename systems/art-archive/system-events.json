@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-27T21:07:31.953Z",
+  "updatedAt": "2026-12-27T23:28:40.550Z",
   "events": [
+    {
+      "id": "395809ed-7eb6-4d66-93a6-9996f6cbf20c",
+      "at": "2026-12-27T23:15:22.966Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "f6ba5eb7-af3d-497c-bcaa-48ce9e4a9773",
+      "at": "2026-12-27T23:14:05.500Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "8debdc97-0f7d-42af-a335-10e56bf82ee9",
       "at": "2026-12-27T20:53:12.093Z",
@@ -878,24 +896,6 @@
     {
       "id": "3f24a456-955c-429f-a991-6c23ea72d47e",
       "at": "2026-12-25T23:35:06.328Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "e5fa2795-8e36-4ae2-bb9d-286c1538f4ce",
-      "at": "2026-12-25T23:19:05.416Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "52fad24a-c169-4ee7-bd9a-f79e0302db7c",
-      "at": "2026-12-25T22:57:05.271Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
