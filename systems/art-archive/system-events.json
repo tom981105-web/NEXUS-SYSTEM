@@ -1,7 +1,43 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-28T17:39:17.922Z",
+  "updatedAt": "2026-12-28T17:54:10.220Z",
   "events": [
+    {
+      "id": "c5926bb7-62f6-496a-a5af-018e9b149b06",
+      "at": "2026-12-28T17:54:06.880Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "f16fdb88-7142-4753-bf12-f26070678161",
+      "at": "2026-12-28T17:53:09.261Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "11901f89-8cba-4116-83ac-586cbab4d4fe",
+      "at": "2026-12-28T17:52:28.513Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "bd63b9d3-0487-47c1-b759-a247ccbb4d3a",
+      "at": "2026-12-28T17:40:26.719Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
     {
       "id": "db5a2691-5352-4dcf-ab1b-0b4638311c3b",
       "at": "2026-12-28T17:39:10.616Z",
@@ -860,42 +896,6 @@
     {
       "id": "2019a53f-eaae-4a59-a7e7-e26ab855f567",
       "at": "2026-12-26T19:22:08.865Z",
-      "service": "Apps Script",
-      "level": "error",
-      "status": "failed",
-      "title": "Apps Script 실행 실패",
-      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
-    },
-    {
-      "id": "c1c9ffe1-2b0e-4a7e-9623-47fb15a43c5f",
-      "at": "2026-12-26T19:21:05.077Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "7f77fda1-7d3e-4e00-aad9-df8bd8f48b95",
-      "at": "2026-12-26T19:06:09.202Z",
-      "service": "Apps Script",
-      "level": "error",
-      "status": "failed",
-      "title": "Apps Script 실행 실패",
-      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
-    },
-    {
-      "id": "ac812872-d990-4ec4-9506-9e5081a52d0e",
-      "at": "2026-12-26T19:05:05.252Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "c3a1c667-6185-4e02-a067-7e1d0b51fd45",
-      "at": "2026-12-26T18:22:40.154Z",
       "service": "Apps Script",
       "level": "error",
       "status": "failed",
