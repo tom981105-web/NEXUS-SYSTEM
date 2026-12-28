@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-27T20:58:09.796Z",
+  "generatedAt": "2026-12-28T10:21:12.083Z",
   "timezone": "Asia/Seoul",
   "schemaVersion": 1,
   "retentionDays": 90,
   "source": "그림 자동화 사용량 로그 / 사용량 로그",
   "summary": {
     "days": 18,
-    "runs": 165,
-    "success": 79,
+    "runs": 164,
+    "success": 78,
     "failed": 73,
-    "successRate": 47.9,
+    "successRate": 47.6,
     "avgElapsed": 213.4
   },
   "daily": [
     {
       "date": "2026-09-30",
-      "runs": 4,
-      "success": 4,
+      "runs": 3,
+      "success": 3,
       "failed": 0,
       "successRate": 100,
       "avgElapsed": null,
       "maxElapsed": 0,
-      "driveVerified": 4,
+      "driveVerified": 3,
       "driveVerifiedRate": 100,
       "regenerations": 0,
       "avgStartDelay": null,
@@ -50,17 +50,6 @@
         },
         {
           "name": "성수",
-          "runs": 1,
-          "success": 1,
-          "failed": 0,
-          "successRate": 100,
-          "avgElapsed": null,
-          "driveVerified": 1,
-          "regenerations": 0,
-          "avgStartDelay": null
-        },
-        {
-          "name": "융화",
           "runs": 1,
           "success": 1,
           "failed": 0,
