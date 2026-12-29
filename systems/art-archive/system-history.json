@@ -1,55 +1,18 @@
 {
-  "generatedAt": "2026-12-29T13:35:15.548Z",
+  "generatedAt": "2026-12-29T13:40:09.393Z",
   "timezone": "Asia/Seoul",
   "schemaVersion": 1,
   "retentionDays": 90,
   "source": "그림 자동화 사용량 로그 / 사용량 로그",
   "summary": {
-    "days": 17,
-    "runs": 157,
-    "success": 71,
+    "days": 16,
+    "runs": 155,
+    "success": 69,
     "failed": 73,
-    "successRate": 45.2,
-    "avgElapsed": 216
+    "successRate": 44.5,
+    "avgElapsed": 215.9
   },
   "daily": [
-    {
-      "date": "2026-10-01",
-      "runs": 2,
-      "success": 2,
-      "failed": 0,
-      "successRate": 100,
-      "avgElapsed": 216.5,
-      "maxElapsed": 274,
-      "driveVerified": 2,
-      "driveVerifiedRate": 100,
-      "regenerations": 0,
-      "avgStartDelay": null,
-      "series": [
-        {
-          "name": "펄퍼스",
-          "runs": 1,
-          "success": 1,
-          "failed": 0,
-          "successRate": 100,
-          "avgElapsed": 159,
-          "driveVerified": 1,
-          "regenerations": 0,
-          "avgStartDelay": null
-        },
-        {
-          "name": "융화",
-          "runs": 1,
-          "success": 1,
-          "failed": 0,
-          "successRate": 100,
-          "avgElapsed": 274,
-          "driveVerified": 1,
-          "regenerations": 0,
-          "avgStartDelay": null
-        }
-      ]
-    },
     {
       "date": "2026-10-02",
       "runs": 7,
