@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-29T00:38:08.458Z",
+  "updatedAt": "2026-12-29T00:54:52.177Z",
   "events": [
+    {
+      "id": "00019cf7-bae8-4679-ab76-6db828882624",
+      "at": "2026-12-29T00:54:06.611Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
+    {
+      "id": "9629a96b-c993-4959-9514-1df3f00f8c55",
+      "at": "2026-12-29T00:39:12.121Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
     {
       "id": "343557de-8279-421d-9fb1-fc4fd6fd01c5",
       "at": "2026-12-29T00:38:05.264Z",
@@ -878,24 +896,6 @@
     {
       "id": "4c663340-699e-491d-b543-8bc52b0ebd39",
       "at": "2026-12-27T08:21:05.504Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "3edbf229-8b1a-41b4-b537-5a420c4c118b",
-      "at": "2026-12-27T07:20:14.160Z",
-      "service": "Apps Script",
-      "level": "error",
-      "status": "failed",
-      "title": "Apps Script 실행 실패",
-      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
-    },
-    {
-      "id": "473d6b4c-2b17-4693-bd78-1cbc94b7c273",
-      "at": "2026-12-27T07:19:05.175Z",
       "service": "Apps Script",
       "level": "info",
       "status": "skipped",
