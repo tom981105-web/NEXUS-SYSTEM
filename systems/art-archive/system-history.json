@@ -1,42 +1,31 @@
 {
-  "generatedAt": "2026-12-29T13:34:16.245Z",
+  "generatedAt": "2026-12-29T13:35:15.548Z",
   "timezone": "Asia/Seoul",
   "schemaVersion": 1,
   "retentionDays": 90,
   "source": "그림 자동화 사용량 로그 / 사용량 로그",
   "summary": {
     "days": 17,
-    "runs": 158,
-    "success": 72,
+    "runs": 157,
+    "success": 71,
     "failed": 73,
-    "successRate": 45.6,
-    "avgElapsed": 214.9
+    "successRate": 45.2,
+    "avgElapsed": 216
   },
   "daily": [
     {
       "date": "2026-10-01",
-      "runs": 3,
-      "success": 3,
+      "runs": 2,
+      "success": 2,
       "failed": 0,
       "successRate": 100,
-      "avgElapsed": 184.7,
+      "avgElapsed": 216.5,
       "maxElapsed": 274,
-      "driveVerified": 3,
+      "driveVerified": 2,
       "driveVerifiedRate": 100,
       "regenerations": 0,
       "avgStartDelay": null,
       "series": [
-        {
-          "name": "수채화",
-          "runs": 1,
-          "success": 1,
-          "failed": 0,
-          "successRate": 100,
-          "avgElapsed": 121,
-          "driveVerified": 1,
-          "regenerations": 0,
-          "avgStartDelay": null
-        },
         {
           "name": "펄퍼스",
           "runs": 1,
