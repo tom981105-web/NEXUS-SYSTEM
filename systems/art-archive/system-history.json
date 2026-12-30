@@ -1,44 +1,18 @@
 {
-  "generatedAt": "2026-12-30T08:02:12.974Z",
+  "generatedAt": "2026-12-30T08:03:10.944Z",
   "timezone": "Asia/Seoul",
   "schemaVersion": 1,
   "retentionDays": 90,
   "source": "그림 자동화 사용량 로그 / 사용량 로그",
   "summary": {
-    "days": 16,
-    "runs": 149,
-    "success": 63,
+    "days": 15,
+    "runs": 148,
+    "success": 62,
     "failed": 73,
-    "successRate": 42.3,
-    "avgElapsed": 218.6
+    "successRate": 41.9,
+    "avgElapsed": 218.5
   },
   "daily": [
-    {
-      "date": "2026-10-02",
-      "runs": 1,
-      "success": 1,
-      "failed": 0,
-      "successRate": 100,
-      "avgElapsed": 226,
-      "maxElapsed": 226,
-      "driveVerified": 1,
-      "driveVerifiedRate": 100,
-      "regenerations": 0,
-      "avgStartDelay": null,
-      "series": [
-        {
-          "name": "펄퍼스",
-          "runs": 1,
-          "success": 1,
-          "failed": 0,
-          "successRate": 100,
-          "avgElapsed": 226,
-          "driveVerified": 1,
-          "regenerations": 0,
-          "avgStartDelay": null
-        }
-      ]
-    },
     {
       "date": "2026-10-03",
       "runs": 14,
