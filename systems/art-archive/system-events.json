@@ -1,7 +1,25 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-30T08:02:51.549Z",
+  "updatedAt": "2026-12-30T10:06:26.259Z",
   "events": [
+    {
+      "id": "49018139-db0e-4516-ae01-f0aa43e80358",
+      "at": "2026-12-30T10:06:24.729Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
+    {
+      "id": "6b14266e-c0fd-40d8-8aed-12e0cb86493d",
+      "at": "2026-12-30T10:06:05.529Z",
+      "service": "Apps Script",
+      "level": "info",
+      "status": "skipped",
+      "title": "Apps Script 실행 건너뜀",
+      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
+    },
     {
       "id": "6f2f4321-2470-4870-b188-689e13352600",
       "at": "2026-12-30T07:51:24.451Z",
@@ -878,24 +896,6 @@
     {
       "id": "2d57dc4c-a6e4-4ca8-a1ba-f6b673321185",
       "at": "2026-12-28T15:35:09.336Z",
-      "service": "Apps Script",
-      "level": "error",
-      "status": "failed",
-      "title": "Apps Script 실행 실패",
-      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
-    },
-    {
-      "id": "889f0632-9efa-4dad-91c4-0a6c0f620fd9",
-      "at": "2026-12-28T15:34:05.263Z",
-      "service": "Apps Script",
-      "level": "info",
-      "status": "skipped",
-      "title": "Apps Script 실행 건너뜀",
-      "message": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
-    },
-    {
-      "id": "bb83960a-5764-46a1-89eb-cb0f5b559083",
-      "at": "2026-12-28T14:49:49.989Z",
       "service": "Apps Script",
       "level": "error",
       "status": "failed",
