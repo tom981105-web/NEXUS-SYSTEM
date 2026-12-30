@@ -1,21 +1,21 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-30T18:10:37.701Z",
+  "updatedAt": "2026-12-30T18:26:11.248Z",
   "timezone": "Asia/Seoul",
-  "overallStatus": "ok",
+  "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-30T18:10:00.529Z",
-      "finishedAt": "2026-12-30T18:10:05.659Z",
-      "result": "skipped",
-      "durationMs": 5130,
+      "startedAt": "2026-12-30T18:26:00.206Z",
+      "finishedAt": "2026-12-30T18:26:05.322Z",
+      "result": "failed",
+      "durationMs": 5116,
       "error": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
     },
     "consecutiveFailures": 0,
-    "busyOrSkipped": true,
-    "busyReason": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀",
+    "busyOrSkipped": false,
+    "busyReason": null,
     "triggerInventoryAvailable": false
   },
   "notionSync": {
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-30T18:10:37.945Z",
+    "updatedAt": "2026-12-30T18:26:11.525Z",
     "fetchResult": "failed",
     "error": "GitHub API 조회 실패 (/actions/runs?branch=main&per_page=10, HTTP 401): {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-30T18:10:23.846Z",
+    "checkedAt": "2026-12-30T18:25:47.702Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-31",
     "planned": 16,
