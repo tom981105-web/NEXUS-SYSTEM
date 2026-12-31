@@ -1,16 +1,16 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-31T05:38:19.133Z",
+  "updatedAt": "2026-12-31T05:53:25.150Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-31T05:38:00.203Z",
-      "finishedAt": "2026-12-31T05:38:05.319Z",
+      "startedAt": "2026-12-31T05:53:00.178Z",
+      "finishedAt": "2026-12-31T05:53:05.290Z",
       "result": "failed",
-      "durationMs": 5116,
+      "durationMs": 5112,
       "error": "다른 자동화 실행이 진행 중이어서 이번 회차를 건너뜀"
     },
     "consecutiveFailures": 0,
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-31T05:38:19.828Z",
+    "updatedAt": "2026-12-31T05:53:26.272Z",
     "fetchResult": "failed",
     "error": "GitHub API 조회 실패 (/actions/runs?branch=main&per_page=10, HTTP 401): {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-31T05:37:42.611Z",
+    "checkedAt": "2026-12-31T05:52:53.857Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-31",
     "planned": 16,
