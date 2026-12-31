@@ -1,7 +1,16 @@
 {
   "version": "1.4",
-  "updatedAt": "2026-12-31T19:42:41.396Z",
+  "updatedAt": "2026-12-31T19:57:44.312Z",
   "events": [
+    {
+      "id": "73daff40-9ab3-4f15-9367-d3b0480717bd",
+      "at": "2026-12-31T19:43:12.710Z",
+      "service": "Apps Script",
+      "level": "error",
+      "status": "failed",
+      "title": "Apps Script 실행 실패",
+      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
+    },
     {
       "id": "c3943a10-81b2-45a4-85ce-4d4437688354",
       "at": "2026-12-31T19:42:05.773Z",
@@ -887,15 +896,6 @@
     {
       "id": "aead7a90-b457-4c30-823e-5c7b5558e951",
       "at": "2026-12-30T14:19:47.975Z",
-      "service": "Apps Script",
-      "level": "error",
-      "status": "failed",
-      "title": "Apps Script 실행 실패",
-      "message": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
-    },
-    {
-      "id": "cba26963-4b61-44e2-995d-d2daeed6ad3b",
-      "at": "2026-12-30T14:18:54.769Z",
       "service": "Apps Script",
       "level": "error",
       "status": "failed",
