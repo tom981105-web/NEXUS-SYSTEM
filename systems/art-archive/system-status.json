@@ -1,19 +1,19 @@
 {
   "version": "1.9.1",
-  "updatedAt": "2026-12-31T00:07:35.999Z",
+  "updatedAt": "2026-12-31T00:23:00.549Z",
   "timezone": "Asia/Seoul",
   "overallStatus": "error",
   "appsScript": {
     "project": "그림 자동화 관리자",
     "lastRun": {
       "functionName": "checkArtworkCompletion",
-      "startedAt": "2026-12-31T00:07:00.165Z",
-      "finishedAt": "2026-12-31T00:07:10.173Z",
+      "startedAt": "2026-12-31T00:22:00.573Z",
+      "finishedAt": "2026-12-31T00:22:24.308Z",
       "result": "failed",
-      "durationMs": 10008,
+      "durationMs": 23735,
       "error": "Error: GitHub 파일 읽기 실패 [ART_ARCHIVE] (art-archive/js/works.js): HTTP 401 / {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}\n    at githubReadTextFile_ (Code:2122:11)\n    at syncExistingArtworkMetadata_ (Code:1478:14)\n    at checkArtworkCompletion (Code:109:5)\n    at __GS_INTERNAL_top_function_call__.gs:1:8"
     },
-    "consecutiveFailures": 27,
+    "consecutiveFailures": 6,
     "busyOrSkipped": false,
     "busyReason": null,
     "triggerInventoryAvailable": false
@@ -30,7 +30,7 @@
   },
   "githubDeploy": {
     "source": "github_api_server_side",
-    "updatedAt": "2026-12-31T00:07:36.463Z",
+    "updatedAt": "2026-12-31T00:23:01.057Z",
     "fetchResult": "failed",
     "error": "GitHub API 조회 실패 (/actions/runs?branch=main&per_page=10, HTTP 401): {\r\n  \"message\": \"Bad credentials\",\r\n  \"documentation_url\": \"https://docs.github.com/rest\",\r\n  \"status\": \"401\"\r\n}",
     "latestRun": {
@@ -253,7 +253,7 @@
     ]
   },
   "automationDailyDiagnosis": {
-    "checkedAt": "2026-12-31T00:07:18.170Z",
+    "checkedAt": "2026-12-31T00:22:42.237Z",
     "timezone": "Asia/Seoul",
     "date": "2026-12-31",
     "planned": 16,
