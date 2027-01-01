@@ -1,42 +1,31 @@
 {
-  "generatedAt": "2027-01-01T08:05:20.922Z",
+  "generatedAt": "2027-01-01T08:07:09.264Z",
   "timezone": "Asia/Seoul",
   "schemaVersion": 1,
   "retentionDays": 90,
   "source": "그림 자동화 사용량 로그 / 사용량 로그",
   "summary": {
     "days": 14,
-    "runs": 129,
-    "success": 44,
+    "runs": 128,
+    "success": 43,
     "failed": 73,
-    "successRate": 34.1,
-    "avgElapsed": 213.5
+    "successRate": 33.6,
+    "avgElapsed": 213.4
   },
   "daily": [
     {
       "date": "2026-10-04",
-      "runs": 5,
-      "success": 5,
+      "runs": 4,
+      "success": 4,
       "failed": 0,
       "successRate": 100,
-      "avgElapsed": 187.4,
+      "avgElapsed": 179.8,
       "maxElapsed": 221,
-      "driveVerified": 5,
+      "driveVerified": 4,
       "driveVerifiedRate": 100,
       "regenerations": 0,
-      "avgStartDelay": 168.2,
+      "avgStartDelay": 159,
       "series": [
-        {
-          "name": "묵수",
-          "runs": 1,
-          "success": 1,
-          "failed": 0,
-          "successRate": 100,
-          "avgElapsed": 218,
-          "driveVerified": 1,
-          "regenerations": 0,
-          "avgStartDelay": 205
-        },
         {
           "name": "신수",
           "runs": 1,
