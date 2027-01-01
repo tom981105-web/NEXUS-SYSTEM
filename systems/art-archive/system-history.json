@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2027-01-01T21:04:09.166Z",
+  "generatedAt": "2027-01-01T21:06:09.222Z",
   "timezone": "Asia/Seoul",
   "schemaVersion": 1,
   "retentionDays": 90,
   "source": "그림 자동화 사용량 로그 / 사용량 로그",
   "summary": {
     "days": 13,
-    "runs": 123,
-    "success": 38,
+    "runs": 122,
+    "success": 37,
     "failed": 73,
-    "successRate": 30.9,
-    "avgElapsed": 215.4
+    "successRate": 30.3,
+    "avgElapsed": 215.7
   },
   "daily": [
     {
       "date": "2026-10-05",
-      "runs": 11,
-      "success": 11,
+      "runs": 10,
+      "success": 10,
       "failed": 0,
       "successRate": 100,
-      "avgElapsed": 294.6,
+      "avgElapsed": 304.4,
       "maxElapsed": 581,
-      "driveVerified": 11,
+      "driveVerified": 10,
       "driveVerifiedRate": 100,
       "regenerations": 0,
-      "avgStartDelay": 844,
+      "avgStartDelay": 913.5,
       "series": [
         {
           "name": "크레스트",
@@ -39,14 +39,14 @@
         },
         {
           "name": "묵수",
-          "runs": 2,
-          "success": 2,
+          "runs": 1,
+          "success": 1,
           "failed": 0,
           "successRate": 100,
-          "avgElapsed": 350.5,
-          "driveVerified": 2,
+          "avgElapsed": 504,
+          "driveVerified": 1,
           "regenerations": 0,
-          "avgStartDelay": 344.5
+          "avgStartDelay": 540
         },
         {
           "name": "신수",
