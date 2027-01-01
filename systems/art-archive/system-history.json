@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2027-01-01T21:38:09.506Z",
+  "generatedAt": "2027-01-01T21:45:10.484Z",
   "timezone": "Asia/Seoul",
   "schemaVersion": 1,
   "retentionDays": 90,
   "source": "그림 자동화 사용량 로그 / 사용량 로그",
   "summary": {
     "days": 13,
-    "runs": 118,
-    "success": 33,
+    "runs": 117,
+    "success": 32,
     "failed": 73,
-    "successRate": 28,
-    "avgElapsed": 216.6
+    "successRate": 27.4,
+    "avgElapsed": 217.8
   },
   "daily": [
     {
       "date": "2026-10-05",
-      "runs": 6,
-      "success": 6,
+      "runs": 5,
+      "success": 5,
       "failed": 0,
       "successRate": 100,
-      "avgElapsed": 370.8,
+      "avgElapsed": 414.8,
       "maxElapsed": 581,
-      "driveVerified": 6,
+      "driveVerified": 5,
       "driveVerifiedRate": 100,
       "regenerations": 0,
-      "avgStartDelay": 870.2,
+      "avgStartDelay": 721,
       "series": [
         {
           "name": "크레스트",
@@ -80,17 +80,6 @@
           "driveVerified": 1,
           "regenerations": 0,
           "avgStartDelay": 1353
-        },
-        {
-          "name": "성수",
-          "runs": 1,
-          "success": 1,
-          "failed": 0,
-          "successRate": 100,
-          "avgElapsed": 151,
-          "driveVerified": 1,
-          "regenerations": 0,
-          "avgStartDelay": 1616
         }
       ]
     },
