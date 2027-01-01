@@ -1,42 +1,31 @@
 {
-  "generatedAt": "2027-01-01T08:07:09.264Z",
+  "generatedAt": "2027-01-01T08:12:17.835Z",
   "timezone": "Asia/Seoul",
   "schemaVersion": 1,
   "retentionDays": 90,
   "source": "그림 자동화 사용량 로그 / 사용량 로그",
   "summary": {
     "days": 14,
-    "runs": 128,
-    "success": 43,
+    "runs": 127,
+    "success": 42,
     "failed": 73,
-    "successRate": 33.6,
-    "avgElapsed": 213.4
+    "successRate": 33.1,
+    "avgElapsed": 213.3
   },
   "daily": [
     {
       "date": "2026-10-04",
-      "runs": 4,
-      "success": 4,
+      "runs": 3,
+      "success": 3,
       "failed": 0,
       "successRate": 100,
-      "avgElapsed": 179.8,
-      "maxElapsed": 221,
-      "driveVerified": 4,
+      "avgElapsed": 166,
+      "maxElapsed": 190,
+      "driveVerified": 3,
       "driveVerifiedRate": 100,
       "regenerations": 0,
-      "avgStartDelay": 159,
+      "avgStartDelay": 90,
       "series": [
-        {
-          "name": "신수",
-          "runs": 1,
-          "success": 1,
-          "failed": 0,
-          "successRate": 100,
-          "avgElapsed": 221,
-          "driveVerified": 1,
-          "regenerations": 0,
-          "avgStartDelay": 366
-        },
         {
           "name": "수채화",
           "runs": 1,
